@@ -1,0 +1,62 @@
+# Jokenpô em Python
+
+Este projeto implementa o jogo Jokenpô (Pedra, Papel e Tesoura) utilizando Python.  
+O jogador enfrenta o computador em partidas sucessivas, com controle de placar e histórico de jogadas.
+
+O jogo é executado diretamente no terminal.
+
+---
+
+## Funcionalidades
+
+- Menu interativo
+- Escolha de jogadas pelo usuário
+- Jogadas aleatórias do computador
+- Contagem de vitórias e empates
+- Histórico de todas as jogadas
+- Encerramento do jogo pelo menu
+
+---
+
+## Tecnologias Utilizadas
+
+- Python 3
+- VS Code
+
+---
+
+## Estrutura do Projeto
+
+jokenpo/
+│
+├── jokenpo.py
+└── README.md
+
+
+---
+
+## Como Executar o Projeto
+
+### Pré-requisitos
+- Python 3 instalado
+- VS Code ou outro editor de código
+
+### Passos
+
+1. Clone o repositório ou baixe os arquivos
+2. Abra a pasta do projeto no VS Code
+3. Abra o terminal integrado
+4. Execute o comando:
+
+```bash
+python jokenpo.py
+
+JOKENPO
+1 - Pedra
+2 - Papel
+3 - Tesoura
+0 - Sair
+
+Escolha a sua jogada: 1
+Você jogou: Pedra
+Computador jogou: Tesoura
